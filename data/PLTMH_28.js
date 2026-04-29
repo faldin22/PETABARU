@@ -1,0 +1,1 @@
+var json_PLTMH_28 = {"type":"FeatureCollection","name":"PLTMH_28","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"NAMA":"PLTMH WINNING","KAPASITAS":"3.6 MW","KEC.":"PASARWAJO","DESA/KEL":"WINNING","KAB/KOTA":"BUTON"},"geometry":{"type":"Point","coordinates":[122.901614641433014,-5.402180717133888]}}]}
